@@ -2,11 +2,10 @@
 
 - [ ]  `no_std` / `forbid(unsafe)` -- Make the `formats/`, `attester/`, `verifier/` work in no_std. A lot of the stuff for handling claims lists and converting data back and forth to DER, etc really do need alloc, so maybe we need to either find or impl a custom arena allocator.
 - [ ] Is the current architecture of one monolithic crate with sub-modules the right architecture, or should we break it into separately-publishable crates?
-- [ ] Python and Java bindings
+- [ ] Publish as Python, Java, and wasm / js packages.
 
 # Features
 
-- [ ] Appraisal Policy format (is there a standards-based one?)
 - [ ] Attestation Result format (is there a standards-based one?)
 - [ ] Config file for the CLI
 - [ ] Sample apps for an attester / verifier.
