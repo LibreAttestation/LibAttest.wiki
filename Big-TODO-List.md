@@ -14,6 +14,9 @@
 - [ ] More formats.
     - [ ] EAT
     - [ ] WebAuthn
+        - [ ] FIDO2
+        - [ ] Passkey
+        - [ ] Windows Hello
     - [ ] Android Google Play
     - [ ] Apple App
     - [ ] tpm2 attest_certify
